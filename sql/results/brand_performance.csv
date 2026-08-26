@@ -1,0 +1,434 @@
+brand,product_count,avg_rating,avg_discount
+Womens Trendz,8,5.0,77.21
+Vedika Jewellery,8,5.0,71.12
+Unnati,5,5.0,69.44
+United,6,5.0,6.33
+Trinketbag,8,5.0,28.19
+TRENDnet,7,5.0,38.98
+Suruchi,5,5.0,46.88
+Smiledrive,6,5.0,30.13
+Regular fit,5,5.0,45.5
+R18Jewels-Fashion&U,13,5.0,66.72
+Prime,5,5.0,54.17
+Pearlz Ocean,10,5.0,72.53
+Nishtaa,9,5.0,5.0
+Nillkin,10,5.0,49.18
+My Design,10,5.0,48.84
+Mast & Harbour,6,5.0,15.85
+Junk,30,5.0,25.23
+Indian Charm,32,5.0,9.92
+Favourite BikerZ,13,5.0,45.42
+Dark Pink,5,5.0,65.04
+Ciemme,8,5.0,5.02
+Casotec,8,5.0,58.87
+Blackberrys,6,5.0,0.0
+JDX,16,4.97,49.22
+Bosch,11,4.95,1.57
+Maroon,26,4.93,66.22
+Generix,13,4.9,62.97
+ETTI,26,4.83,76.74
+Camy,6,4.73,74.27
+Village Handicrafts,13,4.6,4.2
+Zyxel,9,4.5,44.73
+Fayon,16,4.5,63.65
+3a Autocare,18,4.5,34.04
+NEVI,12,4.38,54.41
+Pilot,10,4.33,1.51
+Pearl Paradise,15,4.29,40.72
+Sukkhi,28,4.26,73.51
+Beige,53,4.26,62.17
+Imported,5,4.2,45.42
+Tenda,28,4.18,36.92
+Netgear,17,4.14,31.27
+Vinnis,23,4.07,35.43
+Purple,68,4.07,61.36
+D-Link,13,4.03,46.23
+Orange,10,4.0,68.33
+Onlineshoppee,5,4.0,44.97
+Ndura,7,4.0,38.51
+Mrigya,5,4.0,72.5
+Hako,12,4.0,32.92
+Green,20,4.0,63.71
+Elite Collection,9,4.0,27.74
+Dhrohar,9,4.0,59.75
+Crunchy Fashion,6,4.0,54.11
+Clara,7,4.0,57.08
+ARB,9,4.0,55.89
+Asus,21,3.97,33.98
+Black,146,3.96,60.64
+Regular Fit,53,3.95,53.16
+Edimax,7,3.93,36.88
+Hi Look,27,3.92,38.03
+TP-LINK,21,3.91,36.87
+Pink,80,3.89,63.41
+Natures Plus,7,3.8,4.68
+Intel,6,3.8,23.15
+Slim Fit,26,3.79,43.97
+Regular,256,3.79,48.04
+Ethnic Jewels,5,3.75,80.04
+Multicolor,41,3.74,54.62
+White,115,3.73,61.96
+Slim,205,3.67,46.67
+Belkin,8,3.64,10.36
+Roadster,5,3.6,38.03
+Diovanni,6,3.6,58.0
+JJC,40,3.57,13.56
+Joy Living,11,3.56,3.63
+Huawei,5,3.53,27.84
+iBall,8,3.5,33.13
+Skin,16,3.5,50.89
+Rajasthan Crafts,8,3.5,22.0
+HP,13,3.5,9.85
+Giftwallas,8,3.5,27.99
+Go Hooked,15,3.43,21.45
+Disney,7,3.4,5.71
+Omax,6,3.37,25.35
+i-KitPit,9,3.33,26.39
+Red,78,3.33,57.43
+Clovia,35,3.25,26.69
+Blessed,11,3.22,25.35
+Trident,13,3.21,6.66
+Voylla,267,3.17,24.65
+Intex,6,3.17,41.75
+Blue,63,3.17,64.35
+Brown,20,3.07,67.35
+Rock,11,3.0,25.12
+Durian,29,3.0,35.31
+Color Palatte,8,3.0,51.53
+Agricart,10,3.0,0.0
+APS,9,3.0,60.86
+GoldNera,12,2.98,68.41
+Netis,5,2.9,23.35
+Urthn,6,2.5,58.49
+Speedo,5,2.5,0.0
+Green Girgit,13,2.5,32.39
+Easy Gardening,56,2.5,29.13
+Retina,5,2.4,47.8
+FashBlush,13,2.3,88.98
+VR Designers,20,2.17,65.07
+E-plant,7,2.15,50.82
+Zobello,7,2.0,0.0
+Lapguard,37,2.0,55.35
+First Smart Deal,41,2.0,30.93
+DeStudio,14,2.0,59.11
+UpTown,31,1.67,34.88
+Rk,13,1.67,36.04
+VGreen,11,1.5,22.75
+Yuccabe Italia,22,1.0,52.81
+WearYourShine by PCJ,16,1.0,0.0
+Mee Mee,5,1.0,1.52
+Legrand,9,1.0,20.42
+Informatix,7,1.0,61.38
+Grey,29,1.0,62.61
+Adidas,5,1.0,14.44
+snjmart,5,,70.84
+ortel,13,,50.05
+meSleep,6,,66.91
+kits kart,19,,50.0
+fourgee,9,,70.08
+esoft,5,,50.88
+eKolhapuri,12,,60.02
+e-Fresh,5,,49.67
+dgold,7,,45.63
+Ziveg,5,,44.04
+Zevrr,5,,60.01
+Zaveri Pearls,5,,70.36
+Zaicus,12,,61.05
+YugshaJewels,11,,64.39
+Youshine,5,,49.89
+Yepme,7,,53.86
+Yellow,21,,56.79
+YK,6,,18.35
+Xtreme,9,,46.97
+XEBAC,13,,68.3
+X Gold India,5,,55.89
+Wow,6,,31.29
+Wilkins & Tuscany,6,,38.33
+Welhouse,5,,40.01
+Wallmantra,44,,38.48
+WallDesign,11,,47.31
+Volaliva,7,,47.51
+Viva Fashions,11,,1.59
+Vitalwalls,6,,10.7
+Visaga,5,,18.35
+Vinayak,5,,46.95
+Vijisan,7,,0.0
+Vidhya Kangan,10,,46.86
+Vetra,15,,43.93
+Vero Moda,8,,6.25
+Veinice,5,,61.82
+Vatsalya Creation,15,,63.55
+Vastradi,5,,80.0
+Variation,7,,62.91
+Valtellina,7,,54.41
+Vaishali Bindi and Bangles,18,,65.58
+VRCT,5,,47.97
+VK Jewels,6,,71.04
+VDRIVE,8,,45.62
+Unravel India,5,,17.05
+United Colors of Benetton,6,,47.68
+Unique Designes,5,,46.29
+Unique Design,8,,57.74
+U. R. GOD,5,,53.07
+Twella Creations,10,,69.58
+Trove,6,,45.91
+Toygully,5,,9.24
+Tiedribbons,10,,55.92
+The V Collection,5,,50.06
+The Jewelbox,6,,60.0
+The Intellect Bazaar,8,,50.81
+The Fine World,27,,11.19
+The Art Jewellery,5,,50.23
+Textile India,5,,41.98
+Techone+,20,,43.41
+Tatvaarts,9,,9.99
+Tangerine,5,,21.04
+Tallenge,5,,28.82
+Taj Pearl,6,,29.83
+TUP,6,,59.18
+TIMBERLAKE,8,,30.7
+Super Drool,13,,39.21
+StyleStuffs,5,,66.78
+Starsy,5,,27.03
+Springwel,6,,19.25
+Speedwav,136,,47.94
+Sovam International,10,,55.08
+Smartpro,27,,63.95
+Smart Wall Guru,9,,69.82
+Siyas Collection,5,,33.66
+Sitaram,5,,65.92
+Shree Homdecor,5,,14.93
+Shortkut enterprises,10,,62.58
+Shoppingtara,9,,53.12
+Shopmania,6,,49.09
+Shining Diva,7,,77.14
+ShellysTrends,5,,53.31
+Shaun,5,,69.81
+Shashvat Jewels,18,,19.25
+Services Junction,9,,12.99
+Selfcare,5,,45.63
+Schneider,5,,34.08
+Saviour,14,,16.06
+Sapatos,17,,50.02
+SP Jewellery,5,,60.06
+SNE,6,,82.66
+SMART TRADERS,7,,55.2
+SKI,5,,19.4
+SJPearls,6,,48.32
+SJ,6,,36.26
+SHOPOJ,17,,40.54
+S C Handicrafts,8,,15.2
+Ruchiworld,9,,51.15
+Romano,8,,0.0
+Rega IT,25,,49.01
+Raymond,49,,2.86
+Ratash.Com,5,,51.93
+Rasav Jewels,7,,25.71
+Rama,6,,51.33
+Rakam,24,,14.92
+Rajrang,17,,44.93
+Rajo Raja,5,,0.0
+Radiant Bay,132,,20.15
+Radhesh Creation,9,,50.03
+RYTHMX,8,,72.97
+RRP,6,,75.65
+Quilt India,7,,50.0
+Puma,6,,8.88
+Power Smart,6,,28.18
+Polkakart,5,,47.11
+Pink Rose,13,,59.42
+Petshop7,9,,32.31
+Pet Club51,7,,47.75
+Pawzone,13,,20.92
+Parinaaz,5,,64.47
+Packy Poda,13,,29.9
+PRINT SHAPES,36,,67.07
+P.N.Gadgil Jewellers,9,,30.08
+Outdazzle,8,,21.75
+Olvin,12,,40.3
+Offspring,9,,22.45
+Ocean,7,,23.75
+OEM,10,,49.11
+Nourish,10,,10.01
+Nirosha,7,,63.08
+Neon,5,,45.59
+Naaz,6,,20.77
+NEWGEN TECH,18,,62.36
+Myesquire,9,,49.58
+Muchmore,12,,52.42
+Mothercare,7,,2.86
+Modx,5,,13.11
+Miss Clyra,6,,43.25
+Minerva Naturals,13,,18.61
+Memore,7,,60.72
+Marwal,5,,55.89
+Marc N' Park,7,,37.04
+Manirathnum,15,,54.72
+ManeKo,5,,46.77
+MK,5,,19.96
+MCB Exports,11,,11.79
+Love Bright Jewelry,7,,42.53
+Linzina,5,,48.0
+Lilliput,14,,20.74
+Light Pink,8,,68.25
+Light Blue,6,,69.22
+Laviva,8,,23.74
+Lal Pet Products,5,,2.61
+Lal Haveli,33,,24.68
+Lajo,13,,41.23
+LIFE LIKE,5,,52.36
+LAIBA,5,,38.02
+Kuhuk,33,,65.56
+Kosher,6,,0.0
+Kiara Jewellery,18,,49.34
+Kenway Retail,5,,56.22
+Karatcraft,211,,28.2
+Kanu,20,,51.12
+Juhi Malhotra,7,,13.61
+Joyeria Milan,26,,25.68
+Jojo,6,,54.95
+Jiya Fashion Pretties,6,,51.68
+Jewelshingar,5,,10.66
+Jewels5,26,,29.12
+Jewels Galaxy,9,,65.53
+Jewelizer,34,,56.83
+Jewelina Gems,7,,74.28
+Jewel Touch,25,,60.6
+Jazzup,9,,57.4
+Jainx,5,,59.65
+Jadoo Collections,16,,49.94
+Jacknjewel,6,,35.97
+JacknJewel,7,,32.51
+JEWELIZER,8,,60.9
+JDK NOVELTY,14,,56.25
+Itzmyfashion,7,,29.34
+Italian Fashion,7,,45.05
+Indigocart,6,,56.28
+Indian Fashion Guru,7,,47.92
+IndiWeaves,7,,50.0
+Imli Street,6,,46.99
+Imitzworld,7,,36.59
+Imagine Products,6,,56.05
+Iconnect World,6,,49.29
+INAYA,5,,66.67
+IESD,12,,16.16
+HugMe.fashion,7,,70.0
+Hotpiper,48,,50.66
+Hoopoe Decor,6,,24.72
+Homefoster,9,,0.0
+Home Originals,7,,57.64
+Home Fashion Gallery,7,,29.67
+Hoko,12,,47.65
+Himmlisch,8,,56.15
+Hawai,6,,63.67
+Havells,5,,0.59
+Harp,20,,50.29
+Harissons,5,,0.0
+Handloomhub,7,,35.11
+HIMMLISCH,9,,77.51
+Gurjari,5,,8.0
+Greek Sojourn,6,,38.1
+Gravolite,10,,41.23
+Gifts By Meeta,5,,23.1
+Gift Island,8,,0.0
+Gia,8,,43.18
+Galz4ever,40,,25.9
+GINI & JONY,8,,35.06
+GB Jewellery,5,,49.57
+GALLOWAY,5,,75.77
+GAGA,23,,44.89
+Furst,13,,76.24
+Funcart,5,,23.97
+Fullcutdiamond,22,,30.0
+Fs Mini Klub,8,,0.0
+Friendz,5,,19.97
+Frabjous,11,,32.7
+Foot Candy,5,,34.53
+Firangi,5,,40.87
+Fastway,11,,42.82
+Fashionzaadi,7,,65.39
+Fashion Pitaraa,6,,38.71
+Fashion Era,7,,60.77
+Fashblush,6,,87.49
+Falconoverseas,16,,63.3
+Fabutex,8,,37.06
+Fabulloso,6,,17.1
+Fabpoppy,8,,48.86
+Fab Fashion,5,,54.98
+FURNISHINGLAND,6,,50.0
+FS Mini Klub,11,,2.29
+FRENEMY,5,,57.64
+Exotic India,9,,7.61
+Etti,8,,70.59
+Ethnochic,5,,12.94
+Eshoppee,13,,48.66
+Enthopia,12,,43.92
+Eclat,5,,32.43
+DressBerry,27,,51.92
+Diviniti,11,,0.0
+Diti Jewellery,13,,25.0
+Dilan Jewels,11,,10.0
+Digilight,27,,47.02
+Dhiyaa Traders,6,,79.49
+DailyObjects,8,,15.71
+DECOREX,9,,28.36
+DEBOCK,6,,54.87
+D'clair,7,,33.33
+Czds India,6,,52.87
+Cross Fingers,9,,52.93
+Creative Width Decor,13,,50.07
+Cotton Fab,5,,80.0
+Cotonex,16,,15.88
+Classique Designer Jewellery,5,,79.38
+Caratcents,6,,27.75
+CaratLane,6,,0.0
+CEAT,9,,40.0
+CASEDEAL,6,,75.77
+C9,5,,24.64
+BrandTrendz,5,,54.32
+Bodycare,9,,0.0
+BlueStone,99,,22.34
+Bike World,11,,50.81
+Beebay,7,,19.8
+Be 13,8,,49.03
+Bajya,7,,67.73
+BMS Lifestyle,15,,41.41
+BGS,17,,45.88
+Avaron Projekt,9,,39.18
+AutoGarh,6,,78.14
+Atlantic,7,,37.53
+Asian Gems & Jewels,6,,62.5
+Aroma Comfort,23,,13.06
+Aroma Care,5,,62.44
+Aria,8,,33.35
+Archi Collection,5,,75.84
+Anuradha Art,38,,42.11
+AntiqueShop,5,,40.08
+Anjan,7,,58.11
+Amzer,5,,0.0
+Amit Carpet,5,,32.05
+American Club,5,,54.75
+Allure Auto,468,,65.97
+Ajaero,6,,55.87
+AdroitZ,72,,62.22
+Adorelabel,9,,70.01
+Adimani,8,,77.64
+Adhira,5,,75.35
+Adaa,8,,27.23
+Accessory Mart,8,,38.27
+Aarika,7,,60.31
+Aaradhi,14,,56.8
+Aara Arts,6,,14.44
+Aaishwarya,13,,60.23
+Aaina Home Decor,7,,0.0
+AW,5,,44.48
+ATC,7,,71.97
+ARRA,22,,2.86
+ANASAZI,5,,0.0
+AMY,17,,74.97
+AKUP,22,,48.2
+AJ Dezines,10,,49.8
+ACM,5,,68.12
+925 Silver,11,,20.23
+4D,5,,54.58
+3a AUTOCARE,21,,29.42
